@@ -4,7 +4,6 @@ FROM mcr.microsoft.com/playwright:v1.57.0-jammy
 # Set working directory
 WORKDIR /app
 
-# Copy dependency files first (for better cachingwd )
 COPY package.json yarn.lock ./
 
 # Install dependencies using Yarn
